@@ -1,29 +1,27 @@
 # StopWatch (C# Console)
 
 ## Português
-Aplicação simples de **cronômetro em C#** feita para rodar no **console**.  
-O usuário informa um tempo em **segundos (s)** ou **minutos (m)** e o programa realiza a contagem mostrando o tempo atual até finalizar.
+Aplicação simples de cronômetro feita em **C#** para **console**.  
+O usuário informa um tempo em **segundos (s)** ou **minutos (m)** e o programa faz a contagem exibindo o tempo atual até finalizar.
 
-### Exemplos de uso
+**Exemplos de entrada**
 - `10s` → conta 10 segundos
 - `1m` → conta 1 minuto
 - `0` → encerra o programa
 
-### Executar o projeto
-```bash
+Executar o projeto:
 dotnet run
 
-# StopWatch (C# Console)
+---
 
 ## English
-Simple **stopwatch application in C#** designed to run on the **console**.  
-The user enters a time in **seconds (s)** or **minutes (m)** and the program counts down, displaying the current time until it finishes.
+A simple **C# console stopwatch application**.  
+The user enters a time in **seconds (s)** or **minutes (m)** and the program counts the time, displaying the current seconds until it finishes.
 
-### Examples of use
+**Example inputs**
 - `10s` → counts 10 seconds
 - `1m` → counts 1 minute
-- `0` → closes the program
+- `0` → exits the program
 
-### Run the project
-```bash
+Run the project:
 dotnet run
